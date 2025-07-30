@@ -7,6 +7,8 @@ Lost Citiesのアドオンです。
 
 # Demo Movie
 
+[![DEMO](http://img.youtube.com/vi/m9ViPblu3qs/0.jpg)](https://youtu.be/m9ViPblu3qs)
+
 # 注意事項（絶対読んで！）
 
 * 現在のステータスは超アルファです。今後ガンガン追加/修正していきます
