@@ -3,7 +3,7 @@
 Lost Citiesのアドオンです。
 ちょっとSFチックでポストアポカリプスな世界を生成します！
 
-カスタムハイスピードMech Mod "Pomkots Mechs"のサバイバルモード対応を実現するための要素の一つとして作りました。
+カスタムハイスピードMech Mod "[Pomkots Mechs](https://modrinth.com/mod/pomkots-mechs)"のサバイバルモード対応を実現するための要素の一つとして作りました。
 
 # Demo Movie
 
@@ -82,4 +82,7 @@ Lost Citiesのアドオンです。
 
 Lost Citiesの説明サイト：https://www.mcjty.eu/docs/mods/lost-cities/
 
+# スペシャルサンクス
 
+Pineさん(@Pining_Pine on X)
+戦闘機と軍用艦のご提供、ありがとうございます！
